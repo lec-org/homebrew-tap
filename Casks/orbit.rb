@@ -1,9 +1,9 @@
 cask "orbit" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.2.6"
-  sha256 arm:   "4c6240371d10b6a062b2b2cba9ecf6e6ff01d4a11746de0b7d3e981f1967eb04",
-         intel: "ecc795ddffef59b47fd13927fd8eff63439172eba9bce003d7493bb442502f7e"
+  version "0.2.7"
+  sha256 arm:   "fe6e5bce35cced2b890b423166841cad50c24432d0f0b9aa5bbe0761a3b27d74",
+         intel: "f834faec791821c6d5b71ae051ce30f77be5d7ad13938db8df8cdfb9889fb50e"
 
   url "https://github.com/lec-org/lec-orbit/releases/download/v#{version}/Orbit-#{version}-mac-#{arch}.dmg"
   name "Orbit"
